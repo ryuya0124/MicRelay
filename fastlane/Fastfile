@@ -55,7 +55,7 @@ platform :ios do
     UI.user_error!("Could not read local code signing identities") unless result.success?
     requested_id = ENV["APPLE_DISTRIBUTION_CERTIFICATE_ID"]
     certificates = Spaceship::ConnectAPI::Certificate.all(filter: { certificateType: "DISTRIBUTION,IOS_DISTRIBUTION" })
-    certificate = certificates.find do |candidate|
+    certificate = certificates.sort_by { |candidate| candidate.expiration_date.to_s }.reverse.find do |candidate|
       next false if requested_id && candidate.id != requested_id
       x509 = OpenSSL::X509::Certificate.new(Base64.decode64(candidate.certificate_content))
       identities.include?(OpenSSL::Digest::SHA1.hexdigest(x509.to_der).upcase) && x509.not_after > Time.now
