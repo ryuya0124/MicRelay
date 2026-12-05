@@ -24,7 +24,7 @@
   },
   {
     "name": "addressable",
-    "version": "2.9.2",
+    "version": "2.10.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -68,7 +68,7 @@
   },
   {
     "name": "aws-partitions",
-    "version": "1.1305.0",
+    "version": "1.1316.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -79,7 +79,7 @@
   },
   {
     "name": "aws-sdk-core",
-    "version": "3.268.0",
+    "version": "3.274.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -90,7 +90,7 @@
   },
   {
     "name": "aws-sdk-kms",
-    "version": "1.143.0",
+    "version": "1.146.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -101,7 +101,7 @@
   },
   {
     "name": "aws-sdk-s3",
-    "version": "1.242.0",
+    "version": "1.247.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -168,14 +168,14 @@
   },
   {
     "name": "bundler",
-    "version": "4.0.24",
+    "version": "4.1.1",
     "licenses": [
       "MIT"
     ],
     "homepage": "https://bundler.io",
     "scope": "development",
-    "text": "--- bundler-LICENSE.md ---\n\nThe MIT License\n\nPortions copyright (c) 2010-2019 André Arko\nPortions copyright (c) 2009 Engine Yard\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.",
-    "sha256": "f0335cf4cd2db72967bc8b2c8cba19c6d18d5e28ec682ba75cd3710c8472275e"
+    "text": "--- lib/bundler/vendor/fileutils/COPYING ---\n\nRuby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.\nYou can redistribute it and/or modify it under either the terms of the\n2-clause BSDL (see the file BSDL), or the conditions below:\n\n1. You may make and give away verbatim copies of the source form of the\n   software without restriction, provided that you duplicate all of the\n   original copyright notices and associated disclaimers.\n\n2. You may modify your copy of the software in any way, provided that\n   you do at least ONE of the following:\n\n   a. place your modifications in the Public Domain or otherwise\n      make them Freely Available, such as by posting said\n      modifications to Usenet or an equivalent medium, or by allowing\n      the author to include your modifications in the software.\n\n   b. use the modified software only within your corporation or\n      organization.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n3. You may distribute the software in object code or binary form,\n   provided that you do at least ONE of the following:\n\n   a. distribute the binaries and library files of the software,\n      together with instructions (in the manual page or equivalent)\n      on where to get the original distribution.\n\n   b. accompany the distribution with the machine-readable source of\n      the software.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n4. You may modify and include the part of the software into any other\n   software (possibly commercial).  But some files in the distribution\n   are not written by the author, so that they are not under these terms.\n\n   For the list of those files and their copying conditions, see the\n   file LEGAL.\n\n5. The scripts and library files supplied as input to or produced as\n   output from the software do not automatically fall under the\n   copyright of the software, but belong to whomever generated them,\n   and may be sold commercially, and may be aggregated with this\n   software.\n\n6. THIS SOFTWARE IS PROVIDED \"AS IS\" AND WITHOUT ANY EXPRESS OR\n   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED\n   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\n   PURPOSE.\n\n--- lib/bundler/vendor/thor/LICENSE.md ---\n\nCopyright (c) 2008 Yehuda Katz, Eric Hodel, et al.\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND\nNONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE\nLIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION\nOF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION\nWITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.\n\n--- lib/rubygems/vendor/pub_grub/LICENSE.txt ---\n\nThe MIT License (MIT)\n\nCopyright (c) 2018 John Hawthorn\n\nPermission is hereby granted, free of charge, to any person obtaining a copy\nof this software and associated documentation files (the \"Software\"), to deal\nin the Software without restriction, including without limitation the rights\nto use, copy, modify, merge, publish, distribute, sublicense, and/or sell\ncopies of the Software, and to permit persons to whom the Software is\nfurnished to do so, subject to the following conditions:\n\nThe above copyright notice and this permission notice shall be included in\nall copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR\nIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,\nFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE\nAUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER\nLIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,\nOUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN\nTHE SOFTWARE.\n\n--- lib/rubygems/vendor/securerandom/COPYING ---\n\nRuby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.\nYou can redistribute it and/or modify it under either the terms of the\n2-clause BSDL (see the file BSDL), or the conditions below:\n\n1. You may make and give away verbatim copies of the source form of the\n   software without restriction, provided that you duplicate all of the\n   original copyright notices and associated disclaimers.\n\n2. You may modify your copy of the software in any way, provided that\n   you do at least ONE of the following:\n\n   a. place your modifications in the Public Domain or otherwise\n      make them Freely Available, such as by posting said\n      modifications to Usenet or an equivalent medium, or by allowing\n      the author to include your modifications in the software.\n\n   b. use the modified software only within your corporation or\n      organization.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n3. You may distribute the software in object code or binary form,\n   provided that you do at least ONE of the following:\n\n   a. distribute the binaries and library files of the software,\n      together with instructions (in the manual page or equivalent)\n      on where to get the original distribution.\n\n   b. accompany the distribution with the machine-readable source of\n      the software.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n4. You may modify and include the part of the software into any other\n   software (possibly commercial).  But some files in the distribution\n   are not written by the author, so that they are not under these terms.\n\n   For the list of those files and their copying conditions, see the\n   file LEGAL.\n\n5. The scripts and library files supplied as input to or produced as\n   output from the software do not automatically fall under the\n   copyright of the software, but belong to whomever generated them,\n   and may be sold commercially, and may be aggregated with this\n   software.\n\n6. THIS SOFTWARE IS PROVIDED \"AS IS\" AND WITHOUT ANY EXPRESS OR\n   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED\n   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\n   PURPOSE.\n\n--- lib/rubygems/vendor/uri/COPYING ---\n\nRuby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.\nYou can redistribute it and/or modify it under either the terms of the\n2-clause BSDL (see the file BSDL), or the conditions below:\n\n1. You may make and give away verbatim copies of the source form of the\n   software without restriction, provided that you duplicate all of the\n   original copyright notices and associated disclaimers.\n\n2. You may modify your copy of the software in any way, provided that\n   you do at least ONE of the following:\n\n   a. place your modifications in the Public Domain or otherwise\n      make them Freely Available, such as by posting said\n      modifications to Usenet or an equivalent medium, or by allowing\n      the author to include your modifications in the software.\n\n   b. use the modified software only within your corporation or\n      organization.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n3. You may distribute the software in object code or binary form,\n   provided that you do at least ONE of the following:\n\n   a. distribute the binaries and library files of the software,\n      together with instructions (in the manual page or equivalent)\n      on where to get the original distribution.\n\n   b. accompany the distribution with the machine-readable source of\n      the software.\n\n   c. give non-standard binaries non-standard names, with\n      instructions on where to get the original software distribution.\n\n   d. make other distribution arrangements with the author.\n\n4. You may modify and include the part of the software into any other\n   software (possibly commercial).  But some files in the distribution\n   are not written by the author, so that they are not under these terms.\n\n   For the list of those files and their copying conditions, see the\n   file LEGAL.\n\n5. The scripts and library files supplied as input to or produced as\n   output from the software do not automatically fall under the\n   copyright of the software, but belong to whomever generated them,\n   and may be sold commercially, and may be aggregated with this\n   software.\n\n6. THIS SOFTWARE IS PROVIDED \"AS IS\" AND WITHOUT ANY EXPRESS OR\n   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED\n   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR\n   PURPOSE.\n\n--- bundler-LICENSE.md ---\n\nCopyright (c) Chad Fowler, Rich Kilmer, Jim Weirich and others.\nPortions copyright (c) 2010-2019 André Arko\nPortions copyright (c) 2009 Engine Yard\n\nPermission is hereby granted, free of charge, to any person obtaining\na copy of this software and associated documentation files (the\n\"Software\"), to deal in the Software without restriction, including\nwithout limitation the rights to use, copy, modify, merge, publish,\ndistribute, sublicense, and/or sell copies of the Software, and to\npermit persons to whom the Software is furnished to do so, subject to\nthe following conditions:\n\nThe above copyright notice and this permission notice shall be\nincluded in all copies or substantial portions of the Software.\n\nTHE SOFTWARE IS PROVIDED \"AS IS\", WITHOUT WARRANTY OF ANY KIND,\nEXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF\nMERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.\nIN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY\nCLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,\nTORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE\nSOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.",
+    "sha256": "ccfcf71618f7e05e8e7e145b948780db345579210df3f5a6720c00a7e572abfe"
   },
   {
     "name": "cgi",
@@ -267,7 +267,7 @@
   },
   {
     "name": "domain_name",
-    "version": "0.7.20261031",
+    "version": "0.7.20261117",
     "licenses": [
       "BSD-2-Clause",
       "BSD-3-Clause",
@@ -314,7 +314,7 @@
   },
   {
     "name": "excon",
-    "version": "1.12.0",
+    "version": "1.13.0",
     "licenses": [
       "MIT"
     ],
@@ -402,7 +402,7 @@
   },
   {
     "name": "fastlane",
-    "version": "2.241.2",
+    "version": "2.242.0",
     "licenses": [
       "MIT"
     ],
@@ -435,7 +435,7 @@
   },
   {
     "name": "google-apis-androidpublisher_v3",
-    "version": "0.111.0",
+    "version": "0.112.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -457,7 +457,7 @@
   },
   {
     "name": "google-apis-iamcredentials_v1",
-    "version": "0.28.0",
+    "version": "0.29.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -468,7 +468,7 @@
   },
   {
     "name": "google-apis-playcustomapp_v1",
-    "version": "0.18.0",
+    "version": "0.19.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -479,7 +479,7 @@
   },
   {
     "name": "google-apis-storage_v1",
-    "version": "0.70.0",
+    "version": "0.71.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -501,7 +501,7 @@
   },
   {
     "name": "google-cloud-env",
-    "version": "2.4.1",
+    "version": "2.4.3",
     "licenses": [
       "Apache-2.0"
     ],
@@ -523,7 +523,7 @@
   },
   {
     "name": "google-cloud-storage",
-    "version": "1.62.2",
+    "version": "1.63.0",
     "licenses": [
       "Apache-2.0"
     ],
@@ -545,7 +545,7 @@
   },
   {
     "name": "googleauth",
-    "version": "1.17.7",
+    "version": "1.17.10",
     "licenses": [
       "Apache-2.0"
     ],
@@ -624,7 +624,7 @@
   },
   {
     "name": "jwt",
-    "version": "3.3.0",
+    "version": "3.3.2",
     "licenses": [
       "MIT"
     ],
@@ -714,7 +714,7 @@
   },
   {
     "name": "naturally",
-    "version": "2.3.0",
+    "version": "2.4.0",
     "licenses": [
       "MIT"
     ],
@@ -854,7 +854,7 @@
   },
   {
     "name": "public_suffix",
-    "version": "7.0.5",
+    "version": "7.1.0",
     "licenses": [
       "MIT"
     ],
@@ -911,7 +911,7 @@
   },
   {
     "name": "representable",
-    "version": "3.3.1",
+    "version": "3.4.0",
     "licenses": [
       "MIT"
     ],
@@ -933,7 +933,7 @@
   },
   {
     "name": "rexml",
-    "version": "3.4.4",
+    "version": "3.4.5",
     "licenses": [
       "BSD-2-Clause"
     ],
@@ -956,7 +956,7 @@
   },
   {
     "name": "rubyzip",
-    "version": "3.7.0",
+    "version": "3.7.1",
     "licenses": [
       "BSD-2-Clause"
     ],
@@ -1011,7 +1011,7 @@
   },
   {
     "name": "terminal-table",
-    "version": "4.0.0",
+    "version": "4.1.0",
     "licenses": [
       "MIT"
     ],

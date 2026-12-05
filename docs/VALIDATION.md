@@ -248,3 +248,48 @@ iPad＋KA13でユーザーがON/OFFを録画し、「意図どおりになって
 2026-11-16 22:57 JSTにApp Store本体へ提出し、API読み戻しで`WAITING_FOR_REVIEW`、ビルド15、`AFTER_APPROVAL`を確認。外部TestFlightの`main`にも15を追加し、`WAITING_FOR_BETA_REVIEW`／`WAITING_FOR_REVIEW`とグループへの割り当て、公開リンク有効を確認した。両方とも承認前で、1.1.0が公開済みという意味ではない。日英の説明・更新内容もApple側とローカル原稿が一致した。非公開の総合記録は`artifacts/release/1.1.0-final.json`、App Store提出記録とTestFlight記録も同フォルダに保存。
 
 iPad実機もアプリを削除せず1.1.0（15）へ更新した。Preferences内64ファイルは更新前後のSHA-256が全て一致。端末ロックにより更新後の起動は拒否されており、1.1.0としての新たな実機起動・音響遅延測定は行っていない。録画ON/OFFと写真保存の実音・実機確認は上記ビルド14の記録による。今回の通常Release機能はその実装を引き継いでいる。
+
+
+## 2026-12-05 開発用依存ライブラリの更新
+
+音声処理に使う外部ランタイムライブラリはなく、今回はFastlaneと開発・署名用の依存を更新した。アプリのバージョンは1.1.0 (15)のまま。配布や審査提出は実行していない。
+
+Bundlerを4.0.24から4.1.1へ更新し、直接・間接依存22件を更新した。更新対象は以下のとおり。
+
+|パッケージ|更新前|更新後|
+|---|---|---|
+|addressable|2.9.2|2.10.0|
+|aws-partitions|1.1305.0|1.1316.0|
+|aws-sdk-core|3.268.0|3.274.0|
+|aws-sdk-kms|1.143.0|1.146.0|
+|aws-sdk-s3|1.242.0|1.247.0|
+|domain_name|0.7.20261031|0.7.20261117|
+|excon|1.12.0|1.13.0|
+|fastlane|2.241.2|2.242.0|
+|google-apis-androidpublisher_v3|0.111.0|0.112.0|
+|google-apis-iamcredentials_v1|0.28.0|0.29.0|
+|google-apis-playcustomapp_v1|0.18.0|0.19.0|
+|google-apis-storage_v1|0.70.0|0.71.0|
+|google-cloud-env|2.4.1|2.4.3|
+|google-cloud-storage|1.62.2|1.63.0|
+|googleauth|1.17.7|1.17.10|
+|jwt|3.3.0|3.3.2|
+|naturally|2.3.0|2.4.0|
+|public_suffix|7.0.5|7.1.0|
+|representable|3.3.1|3.4.0|
+|rexml|3.4.4|3.4.5|
+|rubyzip|3.7.0|3.7.1|
+|terminal-table|4.0.0|4.1.0|
+
+ホストのRuby 4.0.10で、default gemのBundler仕様4.1.0と実際に読み込まれる4.0.24が食い違い、`bundle`の再実行が失敗する状態だった。`gem install bundler --version 4.1.1 --user-install --no-document`でユーザー領域に実体をインストールし、lockfileを更新。通常の`bundle`と`bundle exec fastlane`の動作を確認した。
+
+ライセンス105件を解決済みバージョンから再生成し、全件の名前・バージョン・本文SHA-256を検証。Bundlerのトップレベルライセンスは4.1.1の公式リリースコミットにあるMIT.txtと照合し、[出典とハッシュ](../scripts/license_sources/README.md)を記録した。
+
+検証結果：
+
+- `bundle check`、`bundle outdated --strict`：成功、互換範囲内の追加更新なし。
+- Fastlane 2.242.0のバージョン表示、lane一覧、`ios status`のApp Store Connect読み取り：成功。
+- ローカライズ247項目（日本語・英語）の整合性チェック、既存Pythonテスト6件：成功。
+- Xcode 27.2 RCで署名なしiOS Releaseビルド：成功。生成アプリ内のライセンスJSONがソースと完全一致することを確認。
+
+この更新では実機の音声・遅延の再測定はしていない。検証ログはgitignore対象の`artifacts/library-*-20261205.log`と`artifacts/library-update-20261205/`に保存。

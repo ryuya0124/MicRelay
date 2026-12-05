@@ -64,7 +64,7 @@ LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY
 OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF
 SUCH DAMAGE.
 
-## addressable 2.9.2
+## addressable 2.10.0
 
 License identifiers: Apache-2.0
 
@@ -724,7 +724,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## aws-partitions 1.1305.0
+## aws-partitions 1.1316.0
 
 License identifiers: Apache-2.0
 
@@ -934,7 +934,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## aws-sdk-core 3.268.0
+## aws-sdk-core 3.274.0
 
 License identifiers: Apache-2.0
 
@@ -1144,7 +1144,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## aws-sdk-kms 1.143.0
+## aws-sdk-kms 1.146.0
 
 License identifiers: Apache-2.0
 
@@ -1354,7 +1354,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## aws-sdk-s3 1.242.0
+## aws-sdk-s3 1.247.0
 
 License identifiers: Apache-2.0
 
@@ -2110,18 +2110,99 @@ You can redistribute it and/or modify it under either the terms of the
      WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
      PURPOSE.
 
-## bundler 4.0.24
+## bundler 4.1.1
 
 License identifiers: MIT
 
 Project: https://bundler.io
 
---- bundler-LICENSE.md ---
+--- lib/bundler/vendor/fileutils/COPYING ---
 
-The MIT License
+Ruby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.
+You can redistribute it and/or modify it under either the terms of the
+2-clause BSDL (see the file BSDL), or the conditions below:
 
-Portions copyright (c) 2010-2019 André Arko
-Portions copyright (c) 2009 Engine Yard
+1. You may make and give away verbatim copies of the source form of the
+   software without restriction, provided that you duplicate all of the
+   original copyright notices and associated disclaimers.
+
+2. You may modify your copy of the software in any way, provided that
+   you do at least ONE of the following:
+
+   a. place your modifications in the Public Domain or otherwise
+      make them Freely Available, such as by posting said
+      modifications to Usenet or an equivalent medium, or by allowing
+      the author to include your modifications in the software.
+
+   b. use the modified software only within your corporation or
+      organization.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+3. You may distribute the software in object code or binary form,
+   provided that you do at least ONE of the following:
+
+   a. distribute the binaries and library files of the software,
+      together with instructions (in the manual page or equivalent)
+      on where to get the original distribution.
+
+   b. accompany the distribution with the machine-readable source of
+      the software.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+4. You may modify and include the part of the software into any other
+   software (possibly commercial).  But some files in the distribution
+   are not written by the author, so that they are not under these terms.
+
+   For the list of those files and their copying conditions, see the
+   file LEGAL.
+
+5. The scripts and library files supplied as input to or produced as
+   output from the software do not automatically fall under the
+   copyright of the software, but belong to whomever generated them,
+   and may be sold commercially, and may be aggregated with this
+   software.
+
+6. THIS SOFTWARE IS PROVIDED "AS IS" AND WITHOUT ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+   PURPOSE.
+
+--- lib/bundler/vendor/thor/LICENSE.md ---
+
+Copyright (c) 2008 Yehuda Katz, Eric Hodel, et al.
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND
+NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE
+LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
+OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
+WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+
+--- lib/rubygems/vendor/pub_grub/LICENSE.txt ---
+
+The MIT License (MIT)
+
+Copyright (c) 2018 John Hawthorn
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -2140,6 +2221,149 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
+
+--- lib/rubygems/vendor/securerandom/COPYING ---
+
+Ruby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.
+You can redistribute it and/or modify it under either the terms of the
+2-clause BSDL (see the file BSDL), or the conditions below:
+
+1. You may make and give away verbatim copies of the source form of the
+   software without restriction, provided that you duplicate all of the
+   original copyright notices and associated disclaimers.
+
+2. You may modify your copy of the software in any way, provided that
+   you do at least ONE of the following:
+
+   a. place your modifications in the Public Domain or otherwise
+      make them Freely Available, such as by posting said
+      modifications to Usenet or an equivalent medium, or by allowing
+      the author to include your modifications in the software.
+
+   b. use the modified software only within your corporation or
+      organization.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+3. You may distribute the software in object code or binary form,
+   provided that you do at least ONE of the following:
+
+   a. distribute the binaries and library files of the software,
+      together with instructions (in the manual page or equivalent)
+      on where to get the original distribution.
+
+   b. accompany the distribution with the machine-readable source of
+      the software.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+4. You may modify and include the part of the software into any other
+   software (possibly commercial).  But some files in the distribution
+   are not written by the author, so that they are not under these terms.
+
+   For the list of those files and their copying conditions, see the
+   file LEGAL.
+
+5. The scripts and library files supplied as input to or produced as
+   output from the software do not automatically fall under the
+   copyright of the software, but belong to whomever generated them,
+   and may be sold commercially, and may be aggregated with this
+   software.
+
+6. THIS SOFTWARE IS PROVIDED "AS IS" AND WITHOUT ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+   PURPOSE.
+
+--- lib/rubygems/vendor/uri/COPYING ---
+
+Ruby is copyrighted free software by Yukihiro Matsumoto <matz@netlab.jp>.
+You can redistribute it and/or modify it under either the terms of the
+2-clause BSDL (see the file BSDL), or the conditions below:
+
+1. You may make and give away verbatim copies of the source form of the
+   software without restriction, provided that you duplicate all of the
+   original copyright notices and associated disclaimers.
+
+2. You may modify your copy of the software in any way, provided that
+   you do at least ONE of the following:
+
+   a. place your modifications in the Public Domain or otherwise
+      make them Freely Available, such as by posting said
+      modifications to Usenet or an equivalent medium, or by allowing
+      the author to include your modifications in the software.
+
+   b. use the modified software only within your corporation or
+      organization.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+3. You may distribute the software in object code or binary form,
+   provided that you do at least ONE of the following:
+
+   a. distribute the binaries and library files of the software,
+      together with instructions (in the manual page or equivalent)
+      on where to get the original distribution.
+
+   b. accompany the distribution with the machine-readable source of
+      the software.
+
+   c. give non-standard binaries non-standard names, with
+      instructions on where to get the original software distribution.
+
+   d. make other distribution arrangements with the author.
+
+4. You may modify and include the part of the software into any other
+   software (possibly commercial).  But some files in the distribution
+   are not written by the author, so that they are not under these terms.
+
+   For the list of those files and their copying conditions, see the
+   file LEGAL.
+
+5. The scripts and library files supplied as input to or produced as
+   output from the software do not automatically fall under the
+   copyright of the software, but belong to whomever generated them,
+   and may be sold commercially, and may be aggregated with this
+   software.
+
+6. THIS SOFTWARE IS PROVIDED "AS IS" AND WITHOUT ANY EXPRESS OR
+   IMPLIED WARRANTIES, INCLUDING, WITHOUT LIMITATION, THE IMPLIED
+   WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
+   PURPOSE.
+
+--- bundler-LICENSE.md ---
+
+Copyright (c) Chad Fowler, Rich Kilmer, Jim Weirich and others.
+Portions copyright (c) 2010-2019 André Arko
+Portions copyright (c) 2009 Engine Yard
+
+Permission is hereby granted, free of charge, to any person obtaining
+a copy of this software and associated documentation files (the
+"Software"), to deal in the Software without restriction, including
+without limitation the rights to use, copy, modify, merge, publish,
+distribute, sublicense, and/or sell copies of the Software, and to
+permit persons to whom the Software is furnished to do so, subject to
+the following conditions:
+
+The above copyright notice and this permission notice shall be
+included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF
+MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY
+CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
+TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
+SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 ## cgi 0.5.2
 
@@ -2454,7 +2678,7 @@ CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT,
 TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE
 SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## domain_name 0.7.20261031
+## domain_name 0.7.20261117
 
 License identifiers: BSD-2-Clause, BSD-3-Clause, MPL-2.0
 
@@ -2685,7 +2909,7 @@ You can redistribute it and/or modify it under either the terms of the
 All the files in this distribution are covered under either the Ruby's
 license (see the file COPYING) or BSD-2-Clause license (see the file BSDL).
 
-## excon 1.12.0
+## excon 1.13.0
 
 License identifiers: MIT
 
@@ -2923,7 +3147,7 @@ LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION
 OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION
 WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
-## fastlane 2.241.2
+## fastlane 2.242.0
 
 License identifiers: MIT
 
@@ -3040,7 +3264,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## google-apis-androidpublisher_v3 0.111.0
+## google-apis-androidpublisher_v3 0.112.0
 
 License identifiers: Apache-2.0
 
@@ -3460,7 +3684,7 @@ Apache License
     See the License for the specific language governing permissions and
     limitations under the License.
 
-## google-apis-iamcredentials_v1 0.28.0
+## google-apis-iamcredentials_v1 0.29.0
 
 License identifiers: Apache-2.0
 
@@ -3670,7 +3894,7 @@ Apache License
     See the License for the specific language governing permissions and
     limitations under the License.
 
-## google-apis-playcustomapp_v1 0.18.0
+## google-apis-playcustomapp_v1 0.19.0
 
 License identifiers: Apache-2.0
 
@@ -3880,7 +4104,7 @@ Apache License
     See the License for the specific language governing permissions and
     limitations under the License.
 
-## google-apis-storage_v1 0.70.0
+## google-apis-storage_v1 0.71.0
 
 License identifiers: Apache-2.0
 
@@ -4300,7 +4524,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## google-cloud-env 2.4.1
+## google-cloud-env 2.4.3
 
 License identifiers: Apache-2.0
 
@@ -4720,7 +4944,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## google-cloud-storage 1.62.2
+## google-cloud-storage 1.63.0
 
 License identifiers: Apache-2.0
 
@@ -5140,7 +5364,7 @@ Apache License
    See the License for the specific language governing permissions and
    limitations under the License.
 
-## googleauth 1.17.7
+## googleauth 1.17.10
 
 License identifiers: Apache-2.0
 
@@ -6158,7 +6382,7 @@ ext/json/ext/vendor/fast_float_parser.h::
   This file is adapted from the Fast Float C++ library by The fast_float authors https://github.com/fastfloat/fast_float
   It is licensed under the MIT License
 
-## jwt 3.3.0
+## jwt 3.3.2
 
 License identifiers: MIT
 
@@ -6539,7 +6763,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN
 THE SOFTWARE.
 
-## naturally 2.3.0
+## naturally 2.4.0
 
 License identifiers: MIT
 
@@ -7322,7 +7546,7 @@ You can redistribute it and/or modify it under either the terms of the
    WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
    PURPOSE.
 
-## public_suffix 7.0.5
+## public_suffix 7.1.0
 
 License identifiers: MIT
 
@@ -7692,7 +7916,7 @@ You can redistribute it and/or modify it under either the terms of the
      WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR
      PURPOSE.
 
-## representable 3.3.1
+## representable 3.4.0
 
 License identifiers: MIT
 
@@ -7752,7 +7976,7 @@ WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING
 FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR
 OTHER DEALINGS IN THE SOFTWARE.
 
-## rexml 3.4.4
+## rexml 3.4.5
 
 License identifiers: BSD-2-Clause
 
@@ -7978,7 +8202,7 @@ Many thanks for all contributions!
 
 # END pygments/AUTHORS #
 
-## rubyzip 3.7.0
+## rubyzip 3.7.1
 
 License identifiers: BSD-2-Clause
 
@@ -8311,7 +8535,7 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
 
-## terminal-table 4.0.0
+## terminal-table 4.1.0
 
 License identifiers: MIT
 
