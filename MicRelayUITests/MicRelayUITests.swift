@@ -438,14 +438,18 @@ final class MicRelayUITests: XCTestCase {
         XCTAssertTrue(button.waitForExistence(timeout: 10))
         // No headphones are attached in this validation environment.
         XCTAssertTrue(button.isEnabled)
-        if !equalizer { XCTAssertFalse(app.switches["speakerToggle"].value as? String == "1") }
         button.tap()
         XCTAssertTrue(app.alerts.firstMatch.waitForExistence(timeout: 5))
         XCTAssertTrue(app.alerts[title].exists)
         XCTAssertTrue(app.buttons["approveSpeakerStart"].exists)
         screenshot("start-output-explanation-\(language)")
         app.alerts.buttons[cancel].tap()
-        if !equalizer { XCTAssertFalse(app.switches["speakerToggle"].value as? String == "1") }
+        if !equalizer {
+            let speaker = app.switches["speakerToggle"]
+            for _ in 0..<8 where !speaker.exists { app.swipeUp() }
+            XCTAssertTrue(speaker.exists)
+            XCTAssertEqual(speaker.value as? String, "0")
+        }
         screenshot("01-default-headphone-guard")
         app.terminate()
         #endif
@@ -509,6 +513,13 @@ final class MicRelayUITests: XCTestCase {
         XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "Copyright")).firstMatch.exists)
         screenshot("05-dependency-license-full-text")
         XCTAssertTrue(app.navigationBars.buttons.firstMatch.exists)
+        app.terminate()
+        app.launchArguments = japaneseArguments + ["--show-licenses", "--show-dependency-license=bundler"]
+        app.launch()
+        XCTAssertTrue(app.navigationBars["bundler"].waitForExistence(timeout: 5))
+        XCTAssertTrue(app.staticTexts.containing(NSPredicate(format: "label CONTAINS %@", "Chad Fowler")).firstMatch.exists)
+        screenshot("05-bundler-release-license-full-text")
+        app.terminate()
     }
 
     private func screenshot(_ name: String) {
